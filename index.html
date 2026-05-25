@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Frannas Fire | Quality Firewood Delivered</title>
+    <meta
+      name="description"
+      content="Frannas Fire sells dry, ready-to-burn firewood for braais, fireplaces, fire pits, and home heating."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand home-link" href="#top" aria-label="Frannas Fire home"></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#wood">Wood</a>
+        <a href="#delivery">Delivery</a>
+        <a href="#order">Order</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Frannas Fire firewood">
+        <img class="hero-image" src="assets/small-firewood-pile-bg.png" alt="Small pile of split firewood" />
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Dry Bloekom wood for braais, fireplaces and fire pits</p>
+          <h1>Frannas Fire</h1>
+          <p class="hero-copy">
+            Quality split Bloekom wood, packed cleanly and delivered in Bloemfontein so your next fire starts easily and
+            burns beautifully.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#order">Place an order</a>
+            <a class="button secondary" href="#wood">View bundles</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro" aria-label="Why choose Frannas Fire">
+        <div>
+          <p class="section-kicker">Ready when you are</p>
+          <h2>Bloekom firewood that is dry, tidy and easy to use.</h2>
+        </div>
+        <p>
+          Whether it is a weekend braai, a winter evening indoors, or a fire pit with friends, Frannas Fire keeps things
+          simple: reliable Bloekom wood, fair bundles, and friendly delivery across Bloemfontein.
+        </p>
+      </section>
+
+      <section id="wood" class="section">
+        <div class="section-heading">
+          <p class="section-kicker">What we sell</p>
+          <h2>Choose the wood that fits your fire.</h2>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-icon">8kg</div>
+            <h3>8 kg Bags</h3>
+            <p class="price">R25 each</p>
+            <p>Handy bags of dry split Bloekom wood for quick braais, fire pits, and smaller weekend fires.</p>
+          </article>
+          <article class="product-card">
+            <div class="product-icon">25kg</div>
+            <h3>25 kg Bags</h3>
+            <p class="price">R65 each</p>
+            <p>Bigger bags of Bloekom wood for fireplaces, regular braais, and keeping extra wood ready at home.</p>
+          </article>
+          <article class="product-card">
+            <div class="product-icon">Mix</div>
+            <h3>Mixed Orders</h3>
+            <p>Order a few 8 kg bags, 25 kg bags, or a mix that suits your firewood needs.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="delivery" class="section split">
+        <div>
+          <p class="section-kicker">Local delivery</p>
+          <h2>Delivered neatly, stacked where practical.</h2>
+        </div>
+        <div class="delivery-list">
+          <div>
+            <strong>Fast local orders</strong>
+            <span>We operate in Bloemfontein only, with local delivery arranged by WhatsApp.</span>
+          </div>
+          <div>
+            <strong>Clean split pieces</strong>
+            <span>Dry split Bloekom in useful sizes for braais, fireplaces and fire pits.</span>
+          </div>
+          <div>
+            <strong>Simple custom quotes</strong>
+            <span>Send your Bloemfontein area and the amount you need for a quick price.</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="order" class="order-section">
+        <div class="order-copy">
+          <p class="section-kicker">Order in Bloemfontein</p>
+          <h2>Choose your bags and send the order on WhatsApp.</h2>
+          <p>
+            Fill in the basics and the site will open WhatsApp with your order message ready to send. Frannas Fire
+            currently operates in Bloemfontein only.
+          </p>
+        </div>
+
+        <form class="order-form" id="whatsapp-order">
+          <label>
+            Bag size
+            <select id="bag-size" name="bag-size" required>
+              <option value="8 kg bag" data-price="25">8 kg bag - R25</option>
+              <option value="25 kg bag" data-price="65">25 kg bag - R65</option>
+              <option value="Mixed 8 kg and 25 kg bags" data-price="quote">Mixed 8 kg and 25 kg bags</option>
+            </select>
+          </label>
+
+          <label>
+            Quantity
+            <input id="quantity" name="quantity" type="number" min="1" value="1" required />
+          </label>
+
+          <div class="mixed-quantities" id="mixed-quantities" hidden>
+            <label>
+              8 kg bags
+              <input id="quantity-8kg" name="quantity-8kg" type="number" min="0" value="0" />
+            </label>
+            <label>
+              25 kg bags
+              <input id="quantity-25kg" name="quantity-25kg" type="number" min="0" value="0" />
+            </label>
+          </div>
+
+          <label>
+            Your name
+            <input id="customer-name" name="customer-name" type="text" autocomplete="name" placeholder="Your name" />
+          </label>
+
+          <label>
+            Bloemfontein area
+            <input
+              id="area"
+              name="area"
+              type="text"
+              autocomplete="street-address"
+              placeholder="Example: Langenhovenpark"
+              required
+            />
+          </label>
+
+          <label>
+            Notes
+            <textarea id="notes" name="notes" rows="3" placeholder="Delivery time, address notes, or extra details"></textarea>
+          </label>
+
+          <button class="button primary" type="submit">Send order on WhatsApp</button>
+          <p class="form-note">WhatsApp will open with your order message ready to send.</p>
+        </form>
+      </section>
+
+      <section class="call-section" aria-label="Call Frannas Fire">
+        <p class="section-kicker">Call us</p>
+        <h2>Prefer to speak to us?</h2>
+        <a class="call-number" href="tel:+27822385771">082 238 5771</a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span class="footer-brand">
+        <img src="assets/frannas-fire-logo.jpg" alt="" />
+        Frannas Fire
+      </span>
+      <span>Dry Bloekom wood in Bloemfontein. Warm service.</span>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
